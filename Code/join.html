@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join or Create a Team – Kulhivaru Arena</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <img src="image/logo.gif" alt="Animated Logo">
+                Kulhivaru Arena
+            </a>
+            <ul class="nav-menu">
+                <li><a href="sports.html">Sports</a></li>
+                <li><a href="join.html" class="active">Join/Create Team</a></li>
+                <li><a href="media.html">Media</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="content-section">
+            <h2>Join an Existing Team</h2>
+            <div class="sports-grid">
+                <div class="sport-card">
+                    <a href="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2Fmanchester-citys-original-logo-is-free-to-download--460211655684938927%2F&psig=AOvVaw0tMA0Njqv38MLsLr2aM5WS&ust=1749750657928000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCNiZr6T36Y0DFQAAAAAdAAAAABAE" target="_blank" rel="noopener noreferrer">
+                    <img src="media/manch.jpg" alt="Team logo">
+                    </a>
+                    <h3>Malé Eagles FC</h3>
+                    <p>Sport: Football<br>Type: Male-only</p>
+                    <a href="#" class="cta-button" style="margin-top: 15px;">Request to Join</a>
+                </div>
+                <div class="sport-card">
+                    <a href="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.logo-designer.co%2Ffootball-club-inter-milan-unveils-new-logo-design-and-identity%2F&psig=AOvVaw129zL8oZZEvV8qxSjt4rdf&ust=1749750768737000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCND0tdn36Y0DFQAAAAAdAAAAABAE" target="_blank" rel="noopener noreferrer">
+                    <img src="media/inter.png" alt="Team logo">
+                    </a>
+                    <h3>Hulhumalé Heat</h3>
+                    <p>Sport: Volleyball<br>Type: Mixed</p>
+                    <a href="#" class="cta-button" style="margin-top: 15px;">Request to Join</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>Create Your Own Team</h2>
+            <form class="team-form">
+                <div class="form-group">
+                    <label for="team-name">Team Name:</label>
+                    <input type="text" id="team-name" name="team-name" required placeholder="e.g., Villingili Vikings">
+                </div>
+                 <div class="form-group">
+                    <label for="sport">Sport:</label>
+                    <select id="sport" name="sport" required>
+                        <option value="">--Select a Sport--</option>
+                        <option value="football">Football</option>
+                        <option value="futsal">Futsal</option>
+                        <option value="volleyball">Volleyball</option>
+                        <option value="running">Running</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="team-type">Team Type:</label>
+                    <select id="team-type" name="team-type" required>
+                        <option value="">--Select Team Type--</option>
+                        <option value="male">Male-only</option>
+                        <option value="female">Female-only</option>
+                        <option value="mixed">Mixed</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="contact-email">Your Contact Email:</label>
+                    <input type="email" id="contact-email" name="contact-email" required placeholder="So players can contact you">
+                </div>
+                <button type="submit" class="cta-button form-submit-button">Create Team</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Kulhivaru Arena. Bringing community sports together.</p>
+        </div>
+    </footer>
+</body>
+</html>
